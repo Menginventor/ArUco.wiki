@@ -1,13 +1,18 @@
 # Preface
-This repository is summarised from OpenCV based ArUco library developed by Rafael Muñoz and Sergio Garrido. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This repository is summarised from OpenCV based ArUco library developed by Rafael Muñoz and Sergio Garrido. 
 It mostly use for pose estimation by using binary square fiducial markers called ArUco Tag.
 
 <img src="https://github.com/Menginventor/ArUco/blob/master/Picture/ExampleImage.png" width="500" >
 
-ArUco work by detect edges of square tag and identify its ID ,with these process ArUco can provide Tag's position, Orientation and ID so it can read multiple tags with different ID. To follow this interaction you must familiar with python's package , OpenCV and referent frame transformation.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ArUco work by detect edges of square tag and identify its ID ,with these process ArUco can provide Tag's position, Orientation and ID so it can read multiple tags with different ID. To follow this interaction you must familiar with python's package , OpenCV and referent frame transformation.
 
 The preprocess for implement ArUco seem like OpenCV as following.
-# PreProcess
-## 1. Camera calibration
+# Preprocess
+## &nbsp;&nbsp;&nbsp;&nbsp;1. Camera calibration
 <img src="https://github.com/Menginventor/ArUco/blob/master/Picture/Distortion%20SWARD.jpg" width="500" >
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ditorted image from http://swardtoolbox.github.io
+
+&nbsp;&nbsp;&nbsp;&nbsp;Camera's lens can cause distortion to captured image. Distorted image can decrease image processing performance such as line detection when computer searching for straight line but it seem like curved line when distorted.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Camera calibration are algorithm for compensate distortion (from lens in this case). This algorithms preform by find the matrix that transform distorted image to ideal image by capture image that contain specific geometry that computer can model and compare to actual or raw image.
