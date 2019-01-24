@@ -1,4 +1,7 @@
 ### Preface
-    This repository is summarised from OpenCV based ArUco library developed by Rafael Muñoz and Sergio Garrido. It mostly use for pose estimation by using binary square fiducial markers called ArUco Tag.
+This repository is summarised from OpenCV based ArUco library developed by Rafael Muñoz and Sergio Garrido. 
+It mostly use for pose estimation by using binary square fiducial markers called ArUco Tag.
 
+<img src="https://github.com/Menginventor/ArUco/blob/master/Picture/ExampleImage.png" width="500" >
 
+ArUco work by detect edges of square  
