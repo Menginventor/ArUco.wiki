@@ -20,6 +20,7 @@ The preprocess for implement ArUco seem like OpenCV as following.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When apply calibration matrix output image will look like this.
 <img src="https://github.com/Menginventor/ArUco/blob/master/Picture/Calibrated_SWARD.jpg" width="500" >
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ditorted image from http://swardtoolbox.github.io
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Calibrated image from http://swardtoolbox.github.io
+ You will see every straight line seem like straight not
 
  
