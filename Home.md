@@ -1,3 +1,2 @@
 ### Preface
-
-Welcome to the ARUCO wiki!
+    This repositionary is summarised from OpenCV based ArUco library developed by Rafael Muñoz and Sergio Garrido. It mostly use for pose estimation by using binary square fiducial markers called ArUco
